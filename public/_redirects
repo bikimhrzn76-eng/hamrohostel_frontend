@@ -1,0 +1,3 @@
+# Netlify: send API calls to the Render backend (replace the host below), then fall back to the single-page app.
+/api/*  https://YOUR-SERVICE.onrender.com/api/:splat  200
+/*      /index.html                                  200

@@ -1,0 +1,22 @@
+.kpis.five { grid-template-columns: repeat(5, 1fr); }
+.kpi strong { min-height: 2.6rem; }
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; margin: 0 0 1rem; }
+.search { position: relative; flex: 1; min-width: 220px; max-width: 28rem; }
+.search svg { position: absolute; left: 0.85rem; top: 50%; transform: translateY(-50%); color: var(--muted); }
+.search input, .select { padding: 0.72rem 0.9rem; border: 1.5px solid #c8d2e0; border-radius: 10px; background: #fff; color: var(--ink); font: inherit; }
+.search input { width: 100%; padding-left: 2.6rem; }
+.search input:focus, .select:focus { outline: none; border-color: var(--navy); box-shadow: 0 0 0 4px rgba(11, 42, 94, 0.12); }
+.table-card { overflow: hidden; background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); }
+.table-scroll { overflow-x: auto; }
+.tbl { width: 100%; min-width: 640px; border-collapse: collapse; }
+.tbl th { padding: 0.85rem 1.25rem; background: var(--paper); border-bottom: 1px solid var(--line); color: var(--muted); font-size: 0.78rem; font-weight: 600; text-align: left; }
+.tbl td { padding: 1rem 1.25rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.tbl tbody tr:last-child td { border-bottom: 0; }
+.tbl tbody tr:hover { background: #fafcfe; }
+.cell-main { display: block; color: var(--navy); font-weight: 600; }
+.cell-sub { display: block; color: var(--muted); font-size: 0.86rem; }
+.pager { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.9rem 1.25rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+.pager div { display: flex; gap: 0.5rem; }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+@media (max-width: 1100px) { .kpis.five { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 640px) { .kpis.five { grid-template-columns: 1fr 1fr; } .pager { flex-direction: column; align-items: stretch; } }

@@ -1,0 +1,6 @@
+.badge { display: inline-block; padding: 0.2rem 0.65rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600; line-height: 1.4; }
+.badge-core { background: var(--teal-soft); color: #0f5f59; }
+.badge-next { background: var(--amber-soft); color: #8a5600; }
+.badge-planned, .badge-neutral { background: #e8edf4; color: #3d4b63; }
+.badge-live { background: var(--teal-deep); color: #fff; }
+.badge-danger { background: #fde8e6; color: #8f1d14; }

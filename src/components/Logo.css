@@ -1,0 +1,5 @@
+.logo { display: inline-flex; align-items: center; gap: 0.5rem; }
+.logo-word { font: 700 1.3rem var(--display); letter-spacing: -0.02em; color: var(--navy); }
+.logo-word b { color: var(--teal); font-weight: 700; }
+.logo.light .logo-word { color: #fff; }
+.logo.light .logo-word b { color: var(--teal-light); }
